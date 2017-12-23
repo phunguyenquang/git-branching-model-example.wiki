@@ -33,6 +33,7 @@ Create new feature branch to initialize Django project <br/>
 
 #### Finish branch
 ```
+git add .
 git commit -m "Add django project"
 git flow feature finish initialize-django-project
 ```
